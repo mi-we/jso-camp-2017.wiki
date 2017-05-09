@@ -2,7 +2,7 @@ Welcome to the jso-camp-2017 wiki!
 
 
 
-a spring-boot configurationn example for a h2 database: application-defaults.propoerties
+a spring-boot configuration example for a h2 database: application-defaults.propoerties
 
 ```
 # this property causes spring data to execute the following sql scripts startup
